@@ -1,1 +1,0 @@
-AddCharModel(291, 20003, "miqela.dff", "miqela.txd");
